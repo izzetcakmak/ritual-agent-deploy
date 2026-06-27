@@ -53,6 +53,28 @@ Ritual has two kinds of autonomous agents. Mine is **Sovereign**.
 Both share the same guarantee: **the agent lives as long as it has funds** — to kill it you'd
 have to take the whole network down.
 
+![Autonomous Agents on the Ritual explorer](screenshots/autonomous-agents.png)
+
+> The Ritual explorer's *Autonomous Agents* dashboard: Persistent agents are rare and heavy
+> (continuous TEE containers), while Sovereign agents — like mine — are the common, lighter,
+> periodically-waking kind.
+
+---
+
+## A Note on Verification
+
+This agent shows as an **Unverified Contract** on the explorer, and that's expected. The
+harness bytecode is produced by Ritual's `SovereignAgentFactory`, and its Solidity source is
+**not published** (Ritual's GitHub org has no public repos, and the metadata is not pinned to
+IPFS). Blockscout source-verification requires submitting the exact source + compiler settings,
+which only Ritual has — so a deployer cannot verify it themselves. The compiler version is
+known from the bytecode metadata: **`solc v0.8.28`**.
+
+Verification is also **not required** for Genesis-1000 eligibility, which is matched from
+on-chain deploy data rather than verified source.
+
+![Verify & Publish form on the Ritual explorer](screenshots/verify-form.png)
+
 ---
 
 ## Run Locally
