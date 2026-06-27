@@ -1,0 +1,25 @@
+{
+  "name": "ritual-agent-builder-web",
+  "version": "1.0.0",
+  "description": "Static wallet dapp for deploying and managing Ritual sovereign agents.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node serve.js",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@noble/hashes": "1.4.0",
+    "@noble/secp256k1": "2.2.3",
+    "viem": "^2.53.1"
+  },
+  "devDependencies": {
+    "vite": "^4.5.14"
+  },
+  "overrides": {
+    "ws": "8.21.0"
+  }
+}
