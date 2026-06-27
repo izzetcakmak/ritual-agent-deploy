@@ -27,6 +27,15 @@ which uses CREATE2 to produce a deterministic agent ("harness") contract. The ag
 funded and armed; once armed, the Scheduler wakes it at regular intervals to run a CLI agent
 inside a TEE.
 
+### My agent on the Ritual explorer
+
+![My agent on the Ritual explorer](screenshots/agent-explorer.png)
+
+> The deployed agent contract (`0xE725…a1Cb`) on the Ritual explorer — `10,822` bytes of
+> bytecode, compiled with `solc v0.8.28`. It shows as an *Unverified Contract* because the
+> harness source is produced by Ritual's `SovereignAgentFactory` and is not published, so it
+> can't be source-verified by the deployer.
+
 ---
 
 ## Sovereign vs Persistent Agents
